@@ -59,6 +59,15 @@
       },
       "description": "Before building a skill, plugin or MCP server, search public registries (skills.sh, plugin marketplaces, goodailist, awesome-lists, the MCP registry, GitHub) for one that already exists, and decide adopt, adapt, or build.",
       "homepage": "https://github.com/Jollyhrothgar/reuse-plugin"
+    },
+    {
+      "name": "paseo",
+      "source": {
+        "source": "github",
+        "repo": "Jollyhrothgar/paseo-plugin"
+      },
+      "description": "Manage a Paseo workspace from Claude: place work in titled worktree workspaces, launch and follow agents, message them, rename, move and clean up; and Lumbergh, which plans multi-agent work with you and runs it on Paseo.",
+      "homepage": "https://github.com/Jollyhrothgar/paseo-plugin"
     }
   ]
 }

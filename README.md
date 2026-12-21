@@ -33,6 +33,7 @@ it.
 | `session` | Find and resume past Claude Code and OpenCode sessions | `find` — [repo](https://github.com/Jollyhrothgar/session-plugin) |
 | `arch` | A source-grounded, navigable HTML explanation of a system's architecture | `visualize` — [repo](https://github.com/Jollyhrothgar/arch-plugin) |
 | `track-splitter` | Split a long rehearsal recording into named songs | [repo](https://github.com/Jollyhrothgar/track-splitter) |
+| `paseo` | Run your work on Paseo: titled worktree workspaces, a board of what every agent is doing, and Lumbergh to plan and run multi-agent work | `manage`, `lumbergh` — [repo](https://github.com/Jollyhrothgar/paseo-plugin) |
 | `reuse` | Before building a skill, plugin or MCP server, check whether one already exists and decide adopt, adapt, or build | `find` — [repo](https://github.com/Jollyhrothgar/reuse-plugin) |
 
 Skills are namespaced by their plugin: `/vault:note`, `/write:check`,
@@ -46,6 +47,7 @@ architecture.
   `~/workspace/knowledge-vault/main`, and `remind` uses macOS Reminders.
 - **`session`** needs `python3`.
 - **`track-splitter`** needs [uv](https://docs.astral.sh/uv/) and macOS.
+- **`paseo`** needs the Paseo CLI and daemon, `python3`, and Paseo's own skills (`npx skills add getpaseo/paseo`).
 
 ## Layout
 
